@@ -9,9 +9,8 @@ Cloud-Based Disease Prediction App is a healthcare-focused data science project 
 - **Cloud Layer**: Performs data preprocessing (filtering + fuzzy information system) and disease prediction using a **Bidirectional LSTM model**.  
 - **Alert System**: Automatically notifies doctors, hospitals, and patients when high-risk conditions are detected, enabling timely intervention.  
 
----
 
-## 🔑 Key Features
+##  Key Features
 - Real-time health data ingestion via IoT sensors.  
 - Preprocessing pipeline with fuzzy logic for uncertain data.  
 - Deep learning model (Bidirectional LSTM) for disease prediction.  
@@ -19,6 +18,4 @@ Cloud-Based Disease Prediction App is a healthcare-focused data science project 
 - Alert system using Twilio for SMS/email notifications.  
 - Cloud-ready design for deployment on AWS, Azure, or GCP.  
 
----
 
-## 📂 Project Structure
