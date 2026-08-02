@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: disease-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: disease-api
+  template:
+    metadata:
+      labels:
+        app: disease-api
+    spec:
+      containers:
+      - name: api
+        image: disease-prediction-app:latest
+        ports:
+        - containerPort: 5000
