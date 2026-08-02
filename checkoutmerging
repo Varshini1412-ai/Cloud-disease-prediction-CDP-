@@ -1,0 +1,8 @@
+git checkout dev
+git merge feature/data-ingestion
+git merge feature/preprocessing
+git merge feature/model
+git merge feature/api_check
+git merge feature/alerts_check
+git merge feature/dockerfile
+git merge feature/cloud-deployment
