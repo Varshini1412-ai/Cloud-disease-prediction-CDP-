@@ -1,0 +1,18 @@
+version: "3.9"
+services:
+  api:
+    build: .
+    container_name: disease_api
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/app
+    restart: always
+
+  mqtt-broker:
+    image: eclipse-mosquitto:2
+    container_name: mqtt_broker
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    restart: always
